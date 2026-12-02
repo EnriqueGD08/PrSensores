@@ -1,0 +1,1 @@
+{ "name": "PrSensores.Editor", "references": ["PrSensores.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

@@ -1,0 +1,1 @@
+{ "name": "PrSensores.Tests", "references": ["PrSensores.Runtime","Unity.InputSystem","Unity.InputSystem.TestFramework","UnityEngine.TestRunner","UnityEditor.TestRunner"], "includePlatforms": [], "defineConstraints": ["UNITY_INCLUDE_TESTS"], "autoReferenced": false }

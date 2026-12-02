@@ -1,0 +1,1 @@
+{ "name": "PrSensores.Runtime", "rootNamespace": "", "references": ["Unity.InputSystem"], "autoReferenced": true }
